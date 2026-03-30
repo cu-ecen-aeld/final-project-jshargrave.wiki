@@ -1,4 +1,5 @@
 # Overview
+## Raspberry Pi Video Feed to Home Assistant
 The project will expose a camera stream on a `Raspberry Pi` that will then be integrated into a `Home Assistant` to be viewed as needed. This will be accomplished by implementing a custom Linux build utilizing `BuildRoot`, developing a application to expose a video stream, and then connecting `Home Assistant` to that video stream.
 
 ## Goal and Motivation
