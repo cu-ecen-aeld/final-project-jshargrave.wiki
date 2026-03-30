@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64; rv:148.0) Gecko/20100101 Firefox/148.0" version="29.6.6">
+  <diagram name="Page-1" id="p5LsvaU-Md_ruGFNL0Uw">
+    <mxGraphModel dx="2011" dy="1232" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_g5tTYkt2Zx4p79ue6jZ-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="140" width="250" x="240" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="_g5tTYkt2Zx4p79ue6jZ-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="App" vertex="1">
+          <mxGeometry height="80" width="80" x="390" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="_g5tTYkt2Zx4p79ue6jZ-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Camera" vertex="1">
+          <mxGeometry height="80" width="80" x="255" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="_g5tTYkt2Zx4p79ue6jZ-4" edge="1" parent="1" source="_g5tTYkt2Zx4p79ue6jZ-1" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;" target="_g5tTYkt2Zx4p79ue6jZ-3" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="470" y="690" as="sourcePoint" />
+            <mxPoint x="570" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_g5tTYkt2Zx4p79ue6jZ-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Raspberry PI" vertex="1">
+          <mxGeometry height="30" width="80" x="320" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="_g5tTYkt2Zx4p79ue6jZ-6" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="BuildRoot" vertex="1">
+          <mxGeometry height="80" width="80" x="70" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="_g5tTYkt2Zx4p79ue6jZ-7" edge="1" parent="1" source="_g5tTYkt2Zx4p79ue6jZ-6" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="_g5tTYkt2Zx4p79ue6jZ-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="310" y="670" as="sourcePoint" />
+            <mxPoint x="240" y="565" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_g5tTYkt2Zx4p79ue6jZ-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Home Assistant" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="_g5tTYkt2Zx4p79ue6jZ-10" edge="1" parent="1" source="_g5tTYkt2Zx4p79ue6jZ-1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" target="_g5tTYkt2Zx4p79ue6jZ-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="630" as="sourcePoint" />
+            <mxPoint x="590" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_g5tTYkt2Zx4p79ue6jZ-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Video Feed" vertex="1">
+          <mxGeometry height="30" width="80" x="490" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
