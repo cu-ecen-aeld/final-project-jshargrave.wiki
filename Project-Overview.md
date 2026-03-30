@@ -39,4 +39,4 @@ Buildroot Repository will be hosted at [https://github.com/jshargrave/final-proj
 ApplicationX code will be hosted in a repository at [https://github.com/cu-ecen-aeld/final-project-jshargrave](https://github.com/cu-ecen-aeld/final-project-jshargrave)
 
 # Schedule Page
-Link to the [Schedule](https://github.com/users/jshargrave/projects/2).
+Link to the [Schedule](https://github.com/users/jshargrave/projects/2/views/1?groupedBy%5BcolumnId%5D=270503209).
