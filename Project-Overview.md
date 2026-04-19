@@ -35,9 +35,7 @@ Plan on utilizing assignments covering `Buildroot` implementation.
 Will reference past `Buildroot` assignments specifically [Assignment 4](https://www.coursera.org/learn/advanced-embedded-software-development/supplement/Nc1ya/assignment-4-part-2-instructions).
 
 # Source Code Organization
-Buildroot Repository will be hosted at [https://github.com/jshargrave/final-project-jshargrave-buildroot](https://github.com/jshargrave/final-project-jshargrave-buildroot)
-
-ApplicationX code will be hosted in a repository at [https://github.com/cu-ecen-aeld/final-project-jshargrave](https://github.com/cu-ecen-aeld/final-project-jshargrave)
+Application and Buildroot Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-jshargrave/](https://github.com/cu-ecen-aeld/final-project-jshargrave/)
 
 # Schedule Page
 Link to the [Schedule](https://github.com/users/jshargrave/projects/2/views/1?groupedBy%5BcolumnId%5D=270503209).
