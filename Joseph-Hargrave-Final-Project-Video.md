@@ -1,0 +1,25 @@
+# Overview
+
+This page provides an overview of Joseph Hargrave's contribution to the AESD Final Project [Raspberry Pi Video Feed to Home Assistant](https://github.com/cu-ecen-aeld/final-project-jshargrave/wiki/Project-Overview)
+
+# Video Outline
+See <TODO: insert link to video>
+
+The video demonstrates:
+* Full build from clone
+* Flash to SD
+* Verifying simple-rtsp-server running on target
+* Viewing video stream through VLC
+
+## Challenges
+My most difficult challenge when implementing this project were:
+* Buildroot package management
+* Home Assistant Integration
+* Hardware integration
+
+## Lessons Learned
+The most important topics I learned from this project were:
+* Test everything that can be natively first.
+* Buildroot package dependencies are non-trivial and often takes more time to resolve than estimated.
+* Video streams are unstable and easy to break.
+* Test critical hardware components as soon as possible.
