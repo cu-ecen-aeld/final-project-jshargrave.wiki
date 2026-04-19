@@ -51,5 +51,5 @@ Link to the [Schedule](https://github.com/users/jshargrave/projects/2/views/1?gr
 # Future Work
 * Home Assistant Integration
 
-# Final Project Demo
+# Student Video Demos
 [https://github.com/cu-ecen-aeld/final-project-jshargrave/wiki/Joseph-Hargrave-Final-Project-Video](https://github.com/cu-ecen-aeld/final-project-jshargrave/wiki/Joseph-Hargrave-Final-Project-Video)
