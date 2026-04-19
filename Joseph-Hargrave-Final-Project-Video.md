@@ -6,7 +6,7 @@ This page provides an overview of Joseph Hargrave's contribution to the AESD Fin
 [Video Demo](https://drive.google.com/file/d/1QK3e4kbHWxctBOolp7aI8wmo6HacxcRP/view?usp=sharing)
 
 The video demonstrates:
-* Full build from clone
+* Building buildroot image
 * Flash to SD
 * Verifying simple-rtsp-server running on target
 * Viewing video stream through VLC
