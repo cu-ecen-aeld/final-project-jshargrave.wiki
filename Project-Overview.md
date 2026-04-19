@@ -3,7 +3,7 @@
 The project will expose a camera stream on a `Raspberry Pi` that will then be integrated into a `Home Assistant` to be viewed as needed. This will be accomplished by implementing a custom Linux build utilizing `BuildRoot`, developing a application to expose a video stream, and then connecting `Home Assistant` to that video stream.
 
 ## Goal and Motivation
-The main motivation behind this project is to create something useful that enhances my understanding of the core concepts taught in this class. In this case a security camera feed that increases my knowledge of implementing custom linux to target hardware builds.
+The main motivation behind this project is to create something useful that enhances my understanding of the core concepts taught in this class. In this case a security camera feed that increases my knowledge of implementing custom linux to target hardware builds. Additionally I would like to expand my knowledge into custom Home Assistant integrations.
 
 # Architecture
 This project will utilize custom build Linux image flashed to an SD card and installed in a `Raspberry Pi`. The `Raspberry Pi` will interface with a camera and expose a video stream using a custom build application. The video stream will then be displayed in `Home Assistant` over `ethernet/wifi`.
@@ -28,7 +28,7 @@ Plan on utilizing assignments covering `Buildroot` implementation.
 * Buildroot build to target hardware
 
 ## Content Not Covered in Course
-* Video streaming
+* Video streaming - gstreamer
 * Integrating device into Home Assistant
 
 # Shared Material
