@@ -3,7 +3,7 @@
 This page provides an overview of Joseph Hargrave's contribution to the AESD Final Project [Raspberry Pi Video Feed to Home Assistant](https://github.com/cu-ecen-aeld/final-project-jshargrave/wiki/Project-Overview)
 
 # Video Outline
-See <TODO: insert link to video>
+[Video Demo](https://drive.google.com/file/d/1QK3e4kbHWxctBOolp7aI8wmo6HacxcRP/view?usp=sharing)
 
 The video demonstrates:
 * Full build from clone
