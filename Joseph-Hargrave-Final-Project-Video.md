@@ -19,7 +19,7 @@ My most difficult challenge when implementing this project were:
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Test everything that can be natively first.
+* Test everything that can be run natively first.
 * Buildroot package dependencies are non-trivial and often takes more time to resolve than estimated.
 * Video streams are unstable and easy to break.
 * Test critical hardware components as soon as possible.
