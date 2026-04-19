@@ -28,11 +28,17 @@ Plan on utilizing assignments covering `Buildroot` implementation.
 * Buildroot build to target hardware
 
 ## Content Not Covered in Course
-* Video streaming - gstreamer
+* Video streaming - gstreamer 
+  * https://gstreamer.freedesktop.org/documentation/tutorials/basic/gstreamer-tools.html?gi-language=c
+  * https://gstreamer.freedesktop.org/documentation/tutorials/basic/streaming.html?gi-language=c
 * Integrating device into Home Assistant
+  * https://www.home-assistant.io/docs/
 
 # Shared Material
-Will reference past `Buildroot` assignments specifically [Assignment 4](https://www.coursera.org/learn/advanced-embedded-software-development/supplement/Nc1ya/assignment-4-part-2-instructions).
+* [Assignment 4 Part 2 Instructions (BuildRoot)](https://www.coursera.org/learn/advanced-embedded-software-development/supplement/Nc1ya/assignment-4-part-2-instructions).
+* [GStreamer Setup for Buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/GStreamer-Setup-for-Buildroot)
+* [AESD RPi Buildroot Instructions](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
+* [Raspberry Pi Hardware Hints](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints)
 
 # Source Code Organization
 Application and Buildroot Repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-jshargrave/](https://github.com/cu-ecen-aeld/final-project-jshargrave/)
