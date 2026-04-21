@@ -8,7 +8,7 @@ The main motivation behind this project is to create something useful that enhan
 # Architecture
 This project will utilize custom build Linux image flashed to an SD card and installed in a `Raspberry Pi`. The `Raspberry Pi` will interface with a camera and expose a video stream using a custom build application. The video stream will then be viewed over `ethernet/wifi`.
 
-![Alt text](ECE_Final_Project.drawio.png)
+<img width="651" height="171" alt="ECE_Final_Project drawio" src="https://github.com/user-attachments/assets/a801f314-b844-430a-8d6f-4cd4406d2d91" />
 
 # Target Build System
 Plan to utilize `Buildroot` for this project.
