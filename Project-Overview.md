@@ -49,7 +49,7 @@ Application and Buildroot Repository will be hosted at [https://github.com/cu-ec
 Link to the [Schedule](https://github.com/users/jshargrave/projects/2/views/1?groupedBy%5BcolumnId%5D=270503209).
 
 # Future Work
-* Home Assistant Integration
+* Home Assistant Integration - See https://github.com/jshargrave/final-project-jshargrave-buildroot/issues/3
 
 # Student Video Demos
 [https://github.com/cu-ecen-aeld/final-project-jshargrave/wiki/Joseph-Hargrave-Final-Project-Video](https://github.com/cu-ecen-aeld/final-project-jshargrave/wiki/Joseph-Hargrave-Final-Project-Video)
