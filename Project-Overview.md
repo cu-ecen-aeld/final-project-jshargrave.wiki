@@ -1,14 +1,12 @@
 # Overview
-## Raspberry Pi Video Feed to Home Assistant
-The project will expose a camera stream on a `Raspberry Pi` that will then be integrated into a `Home Assistant` to be viewed as needed. This will be accomplished by implementing a custom Linux build utilizing `BuildRoot`, developing a application to expose a video stream, and then connecting `Home Assistant` to that video stream.
-
-In order to meet timeline VLC will be substituted with viewing the video stream until Home Assistant integration is finished.
+## Raspberry Pi Video
+The project will expose a camera stream on a `Raspberry Pi` that will then be viewable as needed. This will be accomplished by implementing a custom Linux build utilizing `BuildRoot`, developing a application to expose a video stream, and then connecting to a video stream viewer.
 
 ## Goal and Motivation
-The main motivation behind this project is to create something useful that enhances my understanding of the core concepts taught in this class. In this case a security camera feed that increases my knowledge of implementing custom linux to target hardware builds. Additionally I would like to expand my knowledge into custom Home Assistant integrations.
+The main motivation behind this project is to create something useful that enhances my understanding of the core concepts taught in this class. In this case a security camera feed that increases my knowledge of implementing custom linux to target hardware builds.
 
 # Architecture
-This project will utilize custom build Linux image flashed to an SD card and installed in a `Raspberry Pi`. The `Raspberry Pi` will interface with a camera and expose a video stream using a custom build application. The video stream will then be displayed in `Home Assistant` over `ethernet/wifi`.
+This project will utilize custom build Linux image flashed to an SD card and installed in a `Raspberry Pi`. The `Raspberry Pi` will interface with a camera and expose a video stream using a custom build application. The video stream will then be viewed over `ethernet/wifi`.
 
 ![Alt text](ECE_Final_Project.drawio.png)
 
@@ -19,8 +17,8 @@ Plan to utilize `Buildroot` for this project.
 Raspberry Pi 3 and will source hardware.
 
 # Open Source Projects Used
-* [Home Assistant](https://www.home-assistant.io/) - Used to integrate and view the video stream.
-* [libcamera](https://libcamera.org/) - Library for video stream.
+* [libcamera](https://libcamera.org/) - Used to verify working hardware.
+* [Gstreamer](https://gstreamer.freedesktop.org/) - RTSP Server and Video Encoding.
 
 # Previously Discussed Content
 Plan on utilizing assignments covering `Buildroot` implementation.
@@ -49,7 +47,7 @@ Application and Buildroot Repository will be hosted at [https://github.com/cu-ec
 Link to the [Schedule](https://github.com/users/jshargrave/projects/2/views/1?groupedBy%5BcolumnId%5D=270503209).
 
 # Future Work
-* Home Assistant Integration - See https://github.com/jshargrave/final-project-jshargrave-buildroot/issues/3
+* Home Assistant Integration - See [Issue 3](https://github.com/jshargrave/final-project-jshargrave-buildroot/issues/3)
 
 # Student Video Demos
 [https://github.com/cu-ecen-aeld/final-project-jshargrave/wiki/Joseph-Hargrave-Final-Project-Video](https://github.com/cu-ecen-aeld/final-project-jshargrave/wiki/Joseph-Hargrave-Final-Project-Video)
