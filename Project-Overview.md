@@ -1,5 +1,5 @@
 # Overview
-## Raspberry Pi Video
+## Raspberry Pi RTPS Video Server
 The project will expose a camera stream on a `Raspberry Pi` that will then be viewable as needed. This will be accomplished by implementing a custom Linux build utilizing `BuildRoot`, developing a application to expose a video stream, and then connecting to a video stream viewer.
 
 ## Goal and Motivation
